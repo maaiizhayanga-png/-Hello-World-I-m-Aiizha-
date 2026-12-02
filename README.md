@@ -40,11 +40,11 @@ Thanks for visiting my GitHub! I'm a BSIT student who is still figuring things o
 
 | # | Activity / Task | Document |
 |:---:|:---|:---:|
-| 01 | TwoDim File | [📄 View PDF](./TwoDIm%20file.pdf) |
-| 02 | Matrix | [📄 View PDF](./Matrix.pdf) |
-| 03 | Midterm Task 2 | [📄 View PDF](./MidTermTask2.pdf) |
-| 04 | Student Grade Management | [📄 View PDF](./StudentsGradeMan.pdf) |
-| 05 | Student Grade Management 2 | [📄 View PDF](./StudentGradeMan2.pdf) |
+| 01 | TwoDim File | [TwoDIm.file.pdf](https://github.com/user-attachments/files/35737182/TwoDIm.file.pdf) |
+| 02 | Matrix | [Matrix.pdf](https://github.com/user-attachments/files/35737227/Matrix.pdf) |
+| 03 | Midterm Task 2 | [MidTermTask2.pdf](https://github.com/user-attachments/files/35737251/MidTermTask2.pdf) |
+| 04 | Student Grade Management |[StudentsGradeMan.pdf](https://github.com/user-attachments/files/35737283/StudentsGradeMan.pdf) |
+| 05 | Student Grade Management 2 |[StudentGradeMan2.pdf](https://github.com/user-attachments/files/35737314/StudentGradeMan2.pdf) |
 
 
 ## 📚 My Coding Journey
