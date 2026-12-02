@@ -34,6 +34,14 @@ Thanks for visiting my GitHub! I'm a BSIT student who is still figuring things o
 - 🌱 Create projects that showcase my skills
 - 🌳 Continue growing as an IT student and future developer
 
+## My Task 📚
+[TwoDIm file.pdf](https://github.com/user-attachments/files/35736860/TwoDIm.file.pdf)
+[Matrix.pdf](https://github.com/user-attachments/files/35736883/Matrix.pdf)
+[MidTermTask2.pdf](https://github.com/user-attachments/files/35736900/MidTermTask2.pdf)
+[StudentsGradeMan.pdf](https://github.com/user-attachments/files/35736921/StudentsGradeMan.pdf)
+[StudentGradeMan2.pdf](https://github.com/user-attachments/files/35736927/StudentGradeMan2.pdf)
+
+
 ## 📚 My Coding Journey
 
 I'm still at the beginning of my journey, and I know there's a lot more to learn. Every project, mistake, and solved error is part of my progress.
