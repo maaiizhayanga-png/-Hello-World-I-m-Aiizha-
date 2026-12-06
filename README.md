@@ -15,25 +15,52 @@
 
 ---
 
-## 🍂 01 — About Me
+## 🍄 01 — About Me
 
-```text
-╭─────────────────────────────────────────────╮
-│  🌿 Hello, I'm Aiizha!                    │
-│                                             │
-│  A BSIT student exploring programming,      │
-│  web development, and creative technology.  │
-│                                             │
-│  Learning by doing, growing through        │
-│  mistakes, and creating one step at a time. │
-╰─────────────────────────────────────────────╯
-```
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=283B2D&height=100&text=✧%20A%20Little%20About%20Me%20✧&fontColor=E8E2CF&fontSize=27&fontAlignY=50" width="100%"/>
+
+<br/>
+
+*ೃ༄ Wandering through creativity, curiosity & code.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌿 The Wanderer
+
+Hello, I'm **Aiizha!**
+
+A BSIT student exploring programming, web development, and creative technology.
+
+Learning by doing, growing through mistakes, and creating one step at a time.
+
+</td>
+<td width="50%" valign="top">
+
+### 🕯️ Little Things About Me
 
 - 🎓 BSIT Student
-- 🌱 Beginner programmer with a curious mind
-- 💻 Learning through practice and experimentation
-- 🎨 Interested in creative and interactive websites
-- ☕ Working toward becoming a skilled IT professional
+- 🌱 Curious beginner programmer
+- 💻 Learning through practice
+- 🎨 Creative & design enthusiast
+- 🍃 Aspiring IT professional
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+`✦` `❀` `☽` `✦`
+
+*“Even the smallest seed takes time to become a forest.”*
+
+</div>
 
 ---
 
