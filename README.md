@@ -11,7 +11,7 @@
 
 <!-- 🌿 YOUR FOREST GIF -->
 <p align="center">
-  <img src="./assets/forest.gif" width="280" alt="Mystical forest animation"/>
+<img src="./download%20(1).gif" width="500" alt="Mystical forest animation"/>
 </p>
 
 ### 🌱 Growing through code, learning through experience.
