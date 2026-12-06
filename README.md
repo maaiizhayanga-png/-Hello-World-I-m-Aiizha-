@@ -4,6 +4,15 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=6B705C&text=Aiizha%20Yanga&fontColor=F5F0E6&fontSize=55&fontAlignY=38&desc=Growing%20one%20line%20of%20code%20at%20a%20time&descAlignY=60&descSize=16" width="100%"/>
+<!-- ✨ ANIMATED TYPING EFFECT -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=3000&pause=1000&color=71866A&center=true&vCenter=true&width=550&lines=Welcome+to+my+little+coding+garden+%F0%9F%8C%BF;Growing+one+line+of+code+at+a+time;Learning%2C+creating%2C+and+exploring+%E2%98%95;Every+little+step+is+progress+%E2%9C%A8" />
+</p>
+
+<!-- 🌿 YOUR FOREST GIF -->
+<p align="center">
+  <img src="./assets/forest.gif" width="280" alt="Mystical forest animation"/>
+</p>
 
 ### 🌱 Growing through code, learning through experience.
 
